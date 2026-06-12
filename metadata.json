@@ -1,0 +1,6 @@
+{
+  "name": "ScholarSync",
+  "description": "A centralized academic notes repository, research hub, and PDF study guide workspace for collaborative academic synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
